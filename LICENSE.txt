@@ -1,0 +1,9 @@
+© 2026 集思室內設計 GIS Interior　版權所有
+
+歡迎把遊戲網址分享給朋友：https://fooicebo-wq.github.io/gis-design-room/
+
+本專案的程式、角色、圖像、音樂與文字，未經集思室內設計書面同意，不得複製、改作、另行散布、商用，
+也不得用於訓練 AI 模型，或請 AI 工具重製、改寫、仿作。公開放在 GitHub 不代表授權使用。
+
+All rights reserved. Sharing the link is welcome. No license is granted to copy, modify, redistribute,
+use commercially, re-create with AI tools, or use for AI training or text-and-data mining.
